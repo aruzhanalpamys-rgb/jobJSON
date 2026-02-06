@@ -1,0 +1,180 @@
+:root {
+  --primary: hsl(180, 29%, 50%);
+  --bg-light: hsl(180, 52%, 96%);
+  --filter-tablets: hsl(180, 31%, 95%);
+  --dark-cyan: hsl(180, 14%, 20%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "League Spartan", sans-serif;
+}
+
+body {
+  background-color: var(--bg-light);
+  min-height: 100vh;
+}
+
+.header-bg {
+  height: 150px;
+  background-color: var(--primary);
+  background-image: url("bg-header-desktop.svg");
+  margin-bottom: 40px;
+}
+
+.container {
+  width: 85%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.filter-bar {
+  background: white;
+  padding: 20px 40px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  margin-top: -70px;
+  margin-bottom: 40px;
+}
+
+.filter-tag {
+  background: var(--filter-tablets);
+  color: var(--primary);
+  font-weight: bold;
+  padding: 0 0 0 10px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.remove-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  font-size: 20px;
+  padding: 5px 10px;
+  margin-left: 10px;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+}
+
+.remove-btn:hover {
+  background: var(--dark-cyan);
+}
+
+.job-card {
+  background: white;
+  margin-bottom: 25px;
+  padding: 30px 40px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.job-card.featured {
+  border-left: 5px solid var(--primary);
+}
+
+.job-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.company {
+  color: var(--primary);
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.badge {
+  color: white;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+.new {
+  background: var(--primary);
+}
+.featured-badge {
+  background: var(--dark-cyan);
+}
+
+.position {
+  margin: 10px 0;
+  cursor: pointer;
+}
+.position:hover {
+  color: var(--primary);
+}
+
+.meta {
+  color: gray;
+  font-size: 14px;
+}
+
+.tag {
+  background: var(--filter-tablets);
+  color: var(--primary);
+  font-weight: bold;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.tag:hover {
+  background: var(--primary);
+  color: white;
+}
+
+button {
+  background: var(--filter-tablets);
+  color: var(--primary);
+  font-weight: bold;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 10px;
+  border: none;
+}
+button:hover {
+  background: var(--primary);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .job-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .job-info {
+    position: relative;
+    padding-bottom: 20px;
+  }
+  .logo {
+    position: absolute;
+    top: -60px;
+    width: 50px;
+  }
+  .tags {
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+    width: 100%;
+    margin-left: 0;
+  }
+  .tag {
+    margin: 0 10px 10px 0;
+    display: inline-block;
+  }
+}
